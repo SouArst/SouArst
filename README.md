@@ -6,11 +6,24 @@ Quality Assurance | Testes Manuais | QA Jr
 
 ## 📝 Sobre mim
 
-Sou focado em qualidade de software e acredito que bons testes são essenciais para entregar produtos confiáveis.
+- Sou focado em qualidade de software e acredito que bons testes são essenciais para entregar produtos confiáveis.
+- Atualmente estudo e aplico práticas de QA manual, passando por todo o ciclo de testes: teste exploratório, criação de cenários, casos de teste, execução e reporte de bugs com evidências.
+- Meu objetivo é conquistar minha primeira oportunidade como QA Jr, construindo uma base sólida em testes manuais antes de avançar para automação.
 
-Atualmente estudo e aplico práticas de QA manual, passando por todo o ciclo de testes: teste exploratório, criação de cenários, casos de teste, execução e reporte de bugs com evidências.
+🎯 Objetivos
 
-Meu objetivo é conquistar minha primeira oportunidade como QA Jr, construindo uma base sólida em testes manuais antes de avançar para automação.
+- Atuar como QA Jr / Analista de Testes Júnior
+- Evoluir futuramente para QA Automation
+- Aprimorar continuamente habilidades de teste e comunicação
+
+🧪 Qualidade & Testes
+
+Testes Manuais
+Teste Exploratório
+Testes Funcionais
+Testes de Regressão
+Testes de Usabilidade
+Noções de Testes de Acessibilidade
 
 ## 💻 Ferramentas e Tecnologias
 
@@ -19,14 +32,6 @@ Meu objetivo é conquistar minha primeira oportunidade como QA Jr, construindo u
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 
-## 🧪 Tipos de Testes
-
-- ✅ **Testes Manuais** - Execução manual de casos de teste e validação de funcionalidades
-- 🔍 **Teste Exploratório** - Descoberta de bugs através de exploração sistemática do software
-- ⚙️ **Testes Funcionais** - Validação das funcionalidades e requisitos do sistema
-- 🔄 **Testes de Regressão** - Garantia de que novas alterações não quebraram funcionalidades existentes
-- 👥 **Testes de Usabilidade** - Avaliação da experiência do usuário e interface
-- ♿ **Testes de Acessibilidade** - Noções de acessibilidade web e inclusão digital
 
 ## 📊 Estatísticas do GitHub
 
@@ -34,7 +39,6 @@ Meu objetivo é conquistar minha primeira oportunidade como QA Jr, construindo u
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SouArst&layout=compact&theme=radical&hide_border=true&bg_color=0D1117)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=SouArst&theme=radical&hide_border=true&background=0D1117)
 
 ## 🔭 Atualmente trabalhando em
 
@@ -50,6 +54,6 @@ Meu objetivo é conquistar minha primeira oportunidade como QA Jr, construindo u
 ## 📫 Como me encontrar
 
 - GitHub: [@SouArst](https://github.com/SouArst)
-- Email: [Alexsandro-Torres](alexsandrorodriguestdb@gmail.com)
+- Email: Alexsandrorodriguestdb@gmail.com
 
 ## ⚡ Curiosidade
