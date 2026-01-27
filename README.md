@@ -18,12 +18,12 @@
 
 🧪 Qualidade & Testes
 
-Testes Manuais.
-Teste Exploratório.
-Testes Funcionais.
-Testes de Regressão.
-Testes de Usabilidade.
-Noções de Testes de Acessibilidade.
+- Testes Manuais.
+- Teste Exploratório.
+- Testes Funcionais.
+- Testes de Regressão.
+- Testes de Usabilidade.
+- Testes de Acessibilidade.
 
 ## 💻 Ferramentas e Tecnologias
 
