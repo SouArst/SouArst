@@ -1,8 +1,16 @@
 # Olá, eu sou Alexsandro! 👋
 
-## 🚀 Sobre mim
+Quality Assurance | Testes Manuais | QA Jr
+📍 Em transição para a área de Qualidade de Software, com foco em testes manuais, documentação e bug reporting.
 
-Analista de QA apaixonado por qualidade de software e sempre em busca de garantir a melhor experiência para os usuários.
+
+## 📝 Sobre mim
+
+Sou focado em qualidade de software e acredito que bons testes são essenciais para entregar produtos confiáveis.
+
+Atualmente estudo e aplico práticas de QA manual, passando por todo o ciclo de testes: teste exploratório, criação de cenários, casos de teste, execução e reporte de bugs com evidências.
+
+Meu objetivo é conquistar minha primeira oportunidade como QA Jr, construindo uma base sólida em testes manuais antes de avançar para automação.
 
 ## 💻 Ferramentas e Tecnologias
 
@@ -26,11 +34,11 @@ Analista de QA apaixonado por qualidade de software e sempre em busca de garanti
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SouArst&layout=compact&theme=radical&hide_border=true&bg_color=0D1117)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=SouArst&theme=radical&hide_border=true&background=0D1117)
+![GitHub Streak](https://streak-stats.demolab.com/?user=SouArst&theme=radical&hide_border=true&background=0D1117)
 
 ## 🔭 Atualmente trabalhando em
 
-- Projetos de teste e garantia de qualidade
+- Projetos pessoais de teste e garantia de qualidade
 - Melhorias contínuas em processos de QA
 
 ## 🌱 Atualmente aprendendo
@@ -42,11 +50,6 @@ Analista de QA apaixonado por qualidade de software e sempre em busca de garanti
 ## 📫 Como me encontrar
 
 - GitHub: [@SouArst](https://github.com/SouArst)
+- Email: [Alexsandro-Torres](alexsandrorodriguestdb@gmail.com)
 
 ## ⚡ Curiosidade
-
-
-
----
-
-⭐️ De [SouArst](https://github.com/SouArst)
