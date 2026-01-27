@@ -1,6 +1,6 @@
 # Olá, eu sou Alexsandro! 👋
 
-Quality Assurance | Testes Manuais | QA Jr
+## Quality Assurance | Testes Manuais | QA Jr.
 📍 Em transição para a área de Qualidade de Software, com foco em testes manuais, documentação e bug reporting.
 
 
@@ -18,12 +18,12 @@ Quality Assurance | Testes Manuais | QA Jr
 
 🧪 Qualidade & Testes
 
-Testes Manuais
-Teste Exploratório
-Testes Funcionais
-Testes de Regressão
-Testes de Usabilidade
-Noções de Testes de Acessibilidade
+Testes Manuais.
+Teste Exploratório.
+Testes Funcionais.
+Testes de Regressão.
+Testes de Usabilidade.
+Noções de Testes de Acessibilidade.
 
 ## 💻 Ferramentas e Tecnologias
 
